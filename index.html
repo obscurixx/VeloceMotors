@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloce Motors — тестовый сайт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="car-art.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo">Veloce<span>Motors</span></a>
+      <ul class="nav-links">
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#categories">Категории</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#contact">Заявка</a></li>
+        <li>
+          <a href="https://t.me/qvvantum" class="nav-cta" target="_blank" rel="noopener noreferrer">@qvvantum</a>
+        </li>
+      </ul>
+      <button class="menu-btn" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-label reveal">Тестовый автосалон</p>
+        <h1 class="hero-title reveal">Найдите машину<br /><em>вашей мечты</em></h1>
+        <p class="hero-text reveal">Спорткары, внедорожники, седаны и электромобили. Заявки принимаем в Telegram.</p>
+        <div class="hero-actions reveal">
+          <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+          <a href="https://t.me/qvvantum" class="btn btn-telegram" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div><strong>240+</strong><span>авто в каталоге</span></div>
+          <div><strong>24/7</strong><span>приём заявок</span></div>
+          <div><strong>TG</strong><span><a href="https://t.me/qvvantum" target="_blank" rel="noopener">@qvvantum</a></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-label">Категории</p>
+          <h2>Выберите тип автомобиля</h2>
+        </header>
+        <div class="category-grid">
+          <a href="#catalog" class="category-card category-card--sport reveal" data-filter="sport">
+            <h3>Спорткары</h3>
+            <p>Динамика и адреналин</p>
+          </a>
+          <a href="#catalog" class="category-card category-card--suv reveal" data-filter="suv">
+            <h3>Внедорожники</h3>
+            <p>Простор и проходимость</p>
+          </a>
+          <a href="#catalog" class="category-card category-card--sedan reveal" data-filter="sedan">
+            <h3>Седаны</h3>
+            <p>Комфорт на каждый день</p>
+          </a>
+          <a href="#catalog" class="category-card category-card--luxury reveal" data-filter="luxury">
+            <h3>Люкс</h3>
+            <p>Премиум и статус</p>
+          </a>
+          <a href="#catalog" class="category-card category-card--electric reveal" data-filter="electric">
+            <h3>Электромобили</h3>
+            <p>Тишина и технологии</p>
+          </a>
+          <a href="#catalog" class="category-card category-card--classic reveal" data-filter="classic">
+            <h3>Классика</h3>
+            <p>Коллекционные модели</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-label">Каталог</p>
+          <h2>Автомобили в продаже</h2>
+        </header>
+
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="sport">Спорткары</button>
+          <button class="filter-btn" data-filter="suv">Внедорожники</button>
+          <button class="filter-btn" data-filter="sedan">Седаны</button>
+          <button class="filter-btn" data-filter="luxury">Люкс</button>
+          <button class="filter-btn" data-filter="electric">Электро</button>
+          <button class="filter-btn" data-filter="classic">Классика</button>
+        </div>
+
+        <div class="car-grid" id="car-grid"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-text reveal">
+          <p class="section-label">О нас</p>
+          <h2>Покупка без сюрпризов</h2>
+          <p>Тестовый сайт автосалона Veloce Motors. Все заявки и вопросы — в Telegram.</p>
+          <ul class="about-list">
+            <li>Ответ в Telegram в течение дня</li>
+            <li>Запись на просмотр авто</li>
+            <li>Помощь с подбором и trade-in</li>
+          </ul>
+          <a href="https://t.me/qvvantum" class="btn btn-telegram" target="_blank" rel="noopener noreferrer">Связаться: @qvvantum</a>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-photo about-photo-art" role="img" aria-label="Автосалон Veloce Motors"></div>
+          <div class="about-card">
+            <span class="about-number">98%</span>
+            <span>клиентов рекомендуют нас друзьям</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="section-label">Обратная связь</p>
+          <h2>Оставить заявку</h2>
+          <p class="contact-desc">
+            Заполните форму — откроется Telegram с готовым текстом. Нажмите <strong>«Отправить»</strong>, и сообщение придёт на
+            <a href="https://t.me/qvvantum" target="_blank" rel="noopener">@qvvantum</a>.
+          </p>
+          <a href="https://t.me/qvvantum" class="contact-tg-link" target="_blank" rel="noopener noreferrer">
+            <span class="tg-icon" aria-hidden="true"></span>
+            Написать напрямую в Telegram
+          </a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <input type="text" name="name" placeholder="Ваше имя" required />
+          <input type="tel" name="phone" placeholder="Телефон" required />
+          <input type="text" name="car" placeholder="Интересующий автомобиль" />
+          <textarea name="message" placeholder="Комментарий к заявке" rows="3"></textarea>
+          <button type="submit" class="btn btn-primary">Отправить заявку в Telegram</button>
+          <p class="form-hint" id="form-hint" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="logo">Veloce<span>Motors</span></a>
+      <p class="footer-tag">Тестовый сайт · 2026</p>
+      <a href="https://t.me/qvvantum" class="footer-tg" target="_blank" rel="noopener noreferrer">Telegram @qvvantum</a>
+    </div>
+  </footer>
+
+  <a
+    href="https://t.me/qvvantum"
+    class="tg-float"
+    id="tg-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Написать в Telegram @qvvantum"
+    title="Написать в Telegram"
+  >
+    <span class="tg-icon" aria-hidden="true"></span>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="telegram.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
